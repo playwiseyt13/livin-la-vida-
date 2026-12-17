@@ -1,0 +1,212 @@
+<html lang="en"><head>
+  <meta name="google-site-verification" content="cfJWRR9jzSZrQ3Vxb5mnfSB_UEq7zQ2o7odwb7k2h68" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover Livin La Vida, an open-world game where your world, your life and your rules come together.">
+  <title>Livin La Vida — Official Website</title>
+  <style>
+    :root {
+      --ink: #fff;
+      --muted: #d9d4ef;
+      --purple: #a855f7;
+      --deep: #090817;
+      --panel: rgba(18, 13, 39, .72);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      color: var(--ink);
+      background: var(--deep);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .hero {
+      min-height: 100vh;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background:
+        linear-gradient(90deg, rgba(5, 5, 20, .68), rgba(5, 5, 20, .10) 70%),
+        linear-gradient(0deg, rgba(7, 5, 20, .85), transparent 45%),
+        url("livin-la-vida-bg.webp") center center / cover no-repeat;
+    }
+    header {
+      width: min(1180px, 92%);
+      margin: 0 auto;
+      padding: 22px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand { font-weight: 900; letter-spacing: 2px; font-size: 1.12rem; text-shadow: 0 2px 14px #160b35; }
+    nav { display: flex; gap: 26px; flex-wrap: wrap; }
+    nav a { font-size: .9rem; font-weight: 700; color: #f5efff; transition: color .2s; }
+    nav a:hover { color: #e1aaff; }
+    .hero-content {
+      width: min(1180px, 92%);
+      margin: auto;
+      padding: 90px 0 120px;
+      max-width: 1180px;
+    }
+    .eyebrow {
+      color: #f0c8ff; font-size: .78rem; font-weight: 800;
+      letter-spacing: 4px; text-transform: uppercase; margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(3rem, 8vw, 6.7rem);
+      line-height: .98; letter-spacing: -3px; max-width: 760px;
+      text-shadow: 0 5px 28px rgba(18, 0, 45, .7);
+    }
+    h1 span { color: #d49aff; }
+    .hero-content p { max-width: 540px; margin: 24px 0 30px; color: #f0eaff; font-size: clamp(1rem, 2vw, 1.2rem); }
+    .actions { display: flex; gap: 14px; flex-wrap: wrap; }
+    .button {
+      display: inline-block; padding: 13px 22px; border-radius: 999px;
+      font-weight: 800; font-size: .9rem; transition: transform .2s, background .2s;
+    }
+    .button:hover { transform: translateY(-3px); }
+    .primary { color: #190b2c; background: #f4d7ff; }
+    .secondary { border: 1px solid rgba(255,255,255,.75); background: rgba(20,10,40,.28); }
+    .scroll-note { position: absolute; bottom: 22px; left: 50%; transform: translateX(-50%); color: #e7d9ff; font-size: .75rem; letter-spacing: 3px; }
+    section { padding: 90px 4%; }
+    .wrap { width: min(1100px, 100%); margin: 0 auto; }
+    .section-kicker { color: #d69bff; font-size: .76rem; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; }
+    h2 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.1; margin: 10px 0 18px; }
+    .intro { color: var(--muted); max-width: 720px; font-size: 1.05rem; }
+    .about { background: linear-gradient(135deg, #100b27, #1d1040); }
+    .feature-grid, .platform-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 34px;
+    }
+    .feature, .platform {
+      background: var(--panel); border: 1px solid rgba(210, 170, 255, .2);
+      border-radius: 20px; padding: 25px; backdrop-filter: blur(10px);
+    }
+    .feature .emoji { font-size: 1.8rem; }
+    .feature h3, .platform h3 { margin: 12px 0 7px; font-size: 1.15rem; }
+    .feature p, .platform p { color: var(--muted); font-size: .94rem; }
+    .features { background: #0b081a; }
+    .platforms { background: radial-gradient(circle at top, #29134a, #090817 65%); }
+    .platform-grid { grid-template-columns: repeat(4, 1fr); }
+    .platform { text-align: center; }
+    .platform .emoji { font-size: 2rem; }
+    .status {
+      display: inline-block; margin-top: 15px; padding: 5px 11px; border-radius: 999px;
+      background: rgba(191, 128, 255, .16); color: #e5c5ff;
+      font-size: .72rem; font-weight: 800; letter-spacing: 1px;
+    }
+    .notice { color: #bdb1d4; font-size: .85rem; margin-top: 22px; }
+    footer { padding: 28px 4%; text-align: center; background: #060510; color: #a99dbf; font-size: .82rem; }
+    @media (max-width: 800px) {
+      .feature-grid { grid-template-columns: 1fr 1fr; }
+      .platform-grid { grid-template-columns: 1fr 1fr; }
+      header { align-items: flex-start; flex-direction: column; }
+      nav { gap: 16px; }
+      .hero { background-position: 58% center; }
+    }
+    @media (max-width: 520px) {
+      .feature-grid, .platform-grid { grid-template-columns: 1fr; }
+      .hero-content { padding-top: 65px; }
+      h1 { letter-spacing: -1.5px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="hero" id="home">
+    <header>
+      <a class="brand" href="#home">LIVIN LA VIDA</a>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#platforms">Platforms</a>
+      </nav>
+    </header>
+
+    <main class="hero-content">
+      <div class="eyebrow">A world waiting to be explored</div>
+      <h1>LIVE YOUR<br><span>OWN STORY.</span></h1>
+      <p>Welcome to Livin La Vida — an open-world experience built around exploration, freedom and making your own memories.</p>
+      <div class="actions">
+        <a class="button primary" href="#about">DISCOVER THE GAME</a>
+        <a class="button secondary" href="#platforms">COMING TO PLATFORMS</a>
+      </div>
+    </main>
+    <div class="scroll-note">SCROLL TO EXPLORE ↓</div>
+  </div>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="section-kicker">The world of Livin La Vida</div>
+      <h2>Your world. Your life. Your rules.</h2>
+      <p class="intro">Step into a world made for discovery. Explore the environment, find your own path and experience the game at your own pace. More details about the world and gameplay will be revealed as development continues.</p>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <div class="wrap">
+      <div class="section-kicker">Make it your adventure</div>
+      <h2>Explore. Experience. Live.</h2>
+      <p class="intro">The vision behind Livin La Vida is an open world full of places to discover and experiences to create.</p>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="emoji">🌄</div>
+          <h3>Open-World Exploration</h3>
+          <p>Discover different locations and explore the world your way.</p>
+        </article>
+        <article class="feature">
+          <div class="emoji">🏙️</div>
+          <h3>A Living Environment</h3>
+          <p>From scenic landscapes to places inspired by everyday life.</p>
+        </article>
+        <article class="feature">
+          <div class="emoji">✨</div>
+          <h3>Your Own Journey</h3>
+          <p>Create your own experiences and make every adventure yours.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="platforms" id="platforms">
+    <div class="wrap">
+      <div class="section-kicker">Choose your platform</div>
+      <h2>Coming to your devices.</h2>
+      <p class="intro">Livin La Vida is planned for these platforms. Download links will appear here when official builds are ready.</p>
+      <div class="platform-grid">
+        <article class="platform">
+          <div class="emoji">🖥️</div>
+          <h3>Windows</h3>
+          <p>PC experience</p>
+          <span class="status">COMING SOON</span>
+        </article>
+        <article class="platform">
+          <div class="emoji">💻</div>
+          <h3>macOS</h3>
+          <p>Mac experience</p>
+          <span class="status">COMING SOON</span>
+        </article>
+        <article class="platform">
+          <div class="emoji">📱</div>
+          <h3>iOS</h3>
+          <p>iPhone and iPad</p>
+          <span class="status">COMING SOON</span>
+        </article>
+        <article class="platform">
+          <div class="emoji">▶️</div>
+          <h3>Google Play</h3>
+          <p>Android devices</p>
+          <span class="status">COMING SOON</span>
+        </article>
+      </div>
+      <p class="notice">Platform availability is planned and not a confirmation of release or store approval.</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Livin La Vida. All rights reserved. | Official Game Website
+  </footer>
+
+
+</body></html>
